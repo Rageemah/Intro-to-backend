@@ -1,6 +1,6 @@
 import dotenv from "dotenv";
 import app from "./app.js"
-import { connectDB } from "./database.js"
+import  connectDB  from "./config/database.js"
 
 // loads environment variables from .env file
 dotenv.config({

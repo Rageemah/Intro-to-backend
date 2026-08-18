@@ -1,0 +1,25 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Rageemah/Intro-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/Rageemah/Intro-to-backend/issues"
+  },
+  "repository": {
+    "type": "module",
+    "url": "git+https://github.com/Rageemah/Intro-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "Rageemah",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node Backend/src/index.js",
+    "dev": "nodemon Backend/src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}

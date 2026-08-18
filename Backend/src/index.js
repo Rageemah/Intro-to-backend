@@ -1,11 +1,11 @@
-import dotenv from "dotenv"
+import dotenv from "dotenv";
 import app from "./app.js"
 import { connectDB } from "./database.js"
 
 // loads environment variables from .env file
 dotenv.config({
     path: "./.env"
-}); 
+});
 
 const startServer = async ()=>{
 
